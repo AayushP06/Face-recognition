@@ -1,0 +1,7 @@
+*.h5
+*.p
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+data/
+images/
